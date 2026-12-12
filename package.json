@@ -1,0 +1,58 @@
+{
+	"name": "n8n-nodes-postqued",
+	"version": "0.1.0",
+	"description": "n8n community node for Postqued: publish and schedule social media posts, run approvals, upload media, read analytics and manage comments.",
+	"license": "MIT",
+	"homepage": "https://github.com/postqued/n8n-nodes-postqued#readme",
+	"bugs": {
+		"url": "https://github.com/postqued/n8n-nodes-postqued/issues"
+	},
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"postqued",
+		"social media",
+		"social media scheduler"
+	],
+	"author": {
+		"name": "syeddhasnainn",
+		"email": "syedhasnainmurtaza@gmail.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/postqued/n8n-nodes-postqued.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/PostquedApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Postqued/Postqued.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.5.5",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	},
+	"packageManager": "pnpm@12.16.1"
+}
