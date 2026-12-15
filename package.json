@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-postqued",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n community node for Postqued: publish and schedule social media posts, run approvals, upload media, read analytics and manage comments.",
 	"license": "MIT",
 	"homepage": "https://github.com/postqued/n8n-nodes-postqued#readme",
